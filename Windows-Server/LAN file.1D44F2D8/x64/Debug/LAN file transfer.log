@@ -1,0 +1,7 @@
+﻿   Qt/MSBuild: 3.4.0.1
+   Qt: 5.12.0
+  LANfiletransfer.cpp
+  main.cpp
+  qrc_LANfiletransfer.cpp
+  moc_LANfiletransfer.cpp
+  LAN file transfer.vcxproj -> E:\QT\LAN file transfer\x64\Debug\LAN file transfer.exe
